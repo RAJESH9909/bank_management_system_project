@@ -1,0 +1,17 @@
+[
+    {
+        "accno": "10000001",
+        "name": "kamal",
+        "balance": 500
+    },
+    {
+        "accno": "10000002",
+        "name": "rohan",
+        "balance": 500
+    },
+    {
+        "accno": "10000003",
+        "name": "lokesh",
+        "balance": 700.0
+    }
+]
